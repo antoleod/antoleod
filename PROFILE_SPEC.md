@@ -92,10 +92,10 @@ A project may appear in the main profile **only when all conditions below are tr
 
 **Verified live set:**
 
-- **Oryxen Labs** — https://oryxen.tech
-- **MyKit** — https://oryxen.tech/mykit/
-- **Wash** — https://oryxen.tech/wash/
-- **MergePilot** — https://oryxen.tech/pilot/
+- **Oryxen Labs** — https://oryxen.cloud
+- **MyKit** — https://oryxen.cloud/mykit/
+- **Wash** — https://oryxen.cloud/wash/
+- **MergePilot** — https://oryxen.cloud/pilot/
 
 Private/internal/incomplete products may remain in GitHub, but they must not be marketed in the profile's featured section until they pass this rule.
 
