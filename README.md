@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./assets/hero.svg" width="100%" alt="Juan Carlos Dioses — IT, Automation and AI" />
 
-[![ORYXEN.TECH](https://img.shields.io/badge/ORYXEN.TECH-00E676?style=for-the-badge&logoColor=black&labelColor=050806)](https://oryxen.tech) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-00E676?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=050806)](https://www.linkedin.com/in/juan-dioses) [![REPOSITORIES](https://img.shields.io/badge/REPOSITORIES-00E676?style=for-the-badge&logo=github&logoColor=black&labelColor=050806)](https://github.com/antoleod?tab=repositories)
+[![ORYXEN.CLOUD](https://img.shields.io/badge/ORYXEN.CLOUD-00E676?style=for-the-badge&logoColor=black&labelColor=050806)](https://oryxen.cloud) [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-00E676?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=050806)](https://www.linkedin.com/in/juan-dioses) [![REPOSITORIES](https://img.shields.io/badge/REPOSITORIES-00E676?style=for-the-badge&logo=github&logoColor=black&labelColor=050806)](https://github.com/antoleod?tab=repositories)
 
 `SYSTEM ONLINE` · `BRUSSELS / BELGIUM` · `BUILDING USEFUL SYSTEMS`
 
@@ -13,7 +13,7 @@
 ## `02 / DEPLOYED SYSTEMS`
 <img src="./assets/projects-live.svg" width="100%" alt="Live projects" />
 
-**[ORYXEN LABS](https://oryxen.tech)** · **[MYKIT](https://oryxen.tech/mykit/)** · **[WASH](https://oryxen.tech/wash/)** · **[MERGEPILOT](https://oryxen.tech/pilot/)**
+**[ORYXEN LABS](https://oryxen.cloud)** · **[MYKIT](https://oryxen.cloud/mykit/)** · **[WASH](https://oryxen.cloud/wash/)** · **[MERGEPILOT](https://oryxen.cloud/pilot/)**
 
 <sub>🟢 LIVE · externally reachable and usable</sub>
 
